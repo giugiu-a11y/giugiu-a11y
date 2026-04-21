@@ -4,9 +4,13 @@ I build local-first tools for AI agent workflows.
 
 Agent summaries are not evidence. Good agent work should leave a receipt: what changed, what ran, what was proven, and what still needs human review.
 
-## First Public Release
+## Public Work
 
 ### [DoneProof](https://github.com/giugiu-a11y/doneproof)
+
+[![Release](https://img.shields.io/github/v/release/giugiu-a11y/doneproof)](https://github.com/giugiu-a11y/doneproof/releases)
+[![CI](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml/badge.svg)](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/giugiu-a11y/doneproof/blob/main/LICENSE)
 
 Verification receipts for AI agent work.
 
@@ -25,8 +29,10 @@ It does not replace review. It makes review harder to fake.
 Start here:
 
 - [Quick Start](https://github.com/giugiu-a11y/doneproof#quick-start)
+- [Latest release](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.2.1)
 - [Agent integrations](https://github.com/giugiu-a11y/doneproof/blob/main/docs/INTEGRATIONS.md)
 - [GitHub Action](https://github.com/giugiu-a11y/doneproof/blob/main/docs/GITHUB_ACTION.md)
+- [Demo](https://github.com/giugiu-a11y/doneproof/blob/main/docs/DEMO.md)
 
 ## Principles
 
