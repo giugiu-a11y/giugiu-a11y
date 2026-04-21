@@ -1,4 +1,4 @@
-# GiuGiu
+# giugiu-a11y
 
 I build local-first tools for AI agent workflows.
 
@@ -12,11 +12,9 @@ Agent summaries are not evidence. Good agent work should leave a receipt: what c
 [![CI](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml/badge.svg)](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/giugiu-a11y/doneproof/blob/main/LICENSE)
 
-Verification receipts for AI agent work.
+Verification receipts for AI agent work. No proof, no done.
 
-No proof, no done.
-
-DoneProof is a small CLI and GitHub Action that asks every agent handoff to record:
+DoneProof is a small CLI and GitHub Action that makes every agent handoff record:
 
 - changed files
 - commands run
@@ -29,7 +27,7 @@ It does not replace review. It makes review harder to fake.
 Start here:
 
 - [Quick Start](https://github.com/giugiu-a11y/doneproof#quick-start)
-- [Latest release](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.2.1)
+- [Latest release](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.4.0)
 - [Agent integrations](https://github.com/giugiu-a11y/doneproof/blob/main/docs/INTEGRATIONS.md)
 - [GitHub Action](https://github.com/giugiu-a11y/doneproof/blob/main/docs/GITHUB_ACTION.md)
 - [Demo](https://github.com/giugiu-a11y/doneproof/blob/main/docs/DEMO.md)
@@ -42,4 +40,4 @@ Start here:
 - No telemetry by default
 - Small, auditable tools before platforms
 
-More public pieces are coming only after release checks pass.
+More public pieces are coming only after DoneProof gets real external signal.
