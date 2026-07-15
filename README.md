@@ -1,43 +1,45 @@
 # giugiu-a11y
 
-I build local-first tools for AI agent workflows.
+I build evidence-first tools for AI agent workflows.
 
-Agent summaries are not evidence. Good agent work should leave a receipt: what changed, what ran, what was proven, and what still needs human review.
+Agents are good at reporting progress. They are less reliable at proving what changed, what ran, and what still needs review. My public work focuses on making that gap visible and machine-checkable.
 
-## Public Work
+## Flagship: [DoneProof](https://github.com/giugiu-a11y/doneproof)
 
-### [DoneProof](https://github.com/giugiu-a11y/doneproof)
+**No proof, no done.**
 
 [![Release](https://img.shields.io/github/v/release/giugiu-a11y/doneproof)](https://github.com/giugiu-a11y/doneproof/releases)
 [![CI](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml/badge.svg)](https://github.com/giugiu-a11y/doneproof/actions/workflows/ci.yml)
+[![Security](https://github.com/giugiu-a11y/doneproof/actions/workflows/security.yml/badge.svg)](https://github.com/giugiu-a11y/doneproof/actions/workflows/security.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/giugiu-a11y/doneproof/blob/main/LICENSE)
 
-Verification receipts for AI agent work. No proof, no done.
+DoneProof turns an AI-agent handoff into an auditable receipt:
 
-DoneProof is a small CLI and GitHub Action that makes every agent handoff record:
-
-- changed files
+- files changed
 - commands run
 - evidence captured
 - residual risks
 - review status
 
-It does not replace review. It makes review harder to fake.
+It does not replace human review. It gives reviewers something concrete to inspect.
 
-Start here:
+Start with the [60-second quick start](https://github.com/giugiu-a11y/doneproof#quick-start), then see the [demo](https://github.com/giugiu-a11y/doneproof/blob/main/docs/DEMO.md), [agent integrations](https://github.com/giugiu-a11y/doneproof/blob/main/docs/INTEGRATIONS.md), and [current release](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.4.0).
 
-- [Quick Start](https://github.com/giugiu-a11y/doneproof#quick-start)
-- [Latest release](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.4.0)
-- [Agent integrations](https://github.com/giugiu-a11y/doneproof/blob/main/docs/INTEGRATIONS.md)
-- [GitHub Action](https://github.com/giugiu-a11y/doneproof/blob/main/docs/GITHUB_ACTION.md)
-- [Demo](https://github.com/giugiu-a11y/doneproof/blob/main/docs/DEMO.md)
+### Current cycle
 
-## Principles
+The active work is [PR #25](https://github.com/giugiu-a11y/doneproof/pull/25): receipt schema validation, full-history secret scanning, and a stricter release gate. Package publishing stays deferred until public users show that the current install path is blocking adoption.
 
-- Evidence over confidence
-- Human review stays final
-- Local-first by default
-- No telemetry by default
-- Small, auditable tools before platforms
+## Upstream work
 
-More public pieces are coming only after DoneProof gets real external signal.
+I also contribute fixes where agent infrastructure fails in ordinary use. Current example: [NousResearch/hermes-agent #15408](https://github.com/NousResearch/hermes-agent/pull/15408), which makes gateway replacement exit cleanly during startup races.
+
+## Other public experiments
+
+- [Multi-Agent Memory Isolation](https://github.com/giugiu-a11y/multi-agent-memory-isolation)
+- [AI Agent Resume Guard](https://github.com/giugiu-a11y/ai-agent-resume-guard)
+
+These are maintenance-only while DoneProof remains the flagship.
+
+## Useful signal
+
+Stars are welcome, but they are not the goal. The signal that matters is a real use case: try DoneProof in one repository, then open a focused issue with the install path, a redacted receipt, and the point where the workflow helped or got in the way.
