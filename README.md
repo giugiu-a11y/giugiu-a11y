@@ -1,10 +1,10 @@
 # Giugiu
 
-## Proof infrastructure for agent-generated work
+## AI can say “done.” I build tools that ask: “show me.”
 
-AI agents can create code faster than humans can review it. The next bottleneck is not generation. It is knowing what changed, what actually ran, what evidence exists, and what still needs human judgment.
+AI coding tools are fast, but their answers can sound more certain than the work really is. When an AI says it finished something, you still need to know what it changed, what it checked, and what a person should review.
 
-I build small, local-first tools for that gap.
+I build small open-source tools that make that easier.
 
 ## [DoneProof](https://github.com/giugiu-a11y/doneproof) — No proof, no done
 
@@ -13,36 +13,39 @@ I build small, local-first tools for that gap.
 [![Security](https://github.com/giugiu-a11y/doneproof/actions/workflows/security.yml/badge.svg)](https://github.com/giugiu-a11y/doneproof/actions/workflows/security.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/giugiu-a11y/doneproof/blob/main/LICENSE)
 
-DoneProof turns an AI-agent handoff into a review receipt:
+DoneProof gives every AI coding job a receipt:
 
-- files changed
-- commands run
-- evidence captured
-- residual risks
-- review status
+- what changed;
+- what was checked;
+- what proof was saved;
+- what could still go wrong;
+- whether a person has reviewed it.
 
 | The agent says | The reviewer gets |
 |---|---|
-| “Done” | `awaiting_review` until a human decides |
-| “Tests passed” | explicit commands and evidence |
-| “I changed a few files” | a concrete changed-file list |
-| “Looks safe” | residual risks written down |
+| “Done” | “Ready for a person to review” |
+| “Tests passed” | Which checks were reported and what proof was left |
+| “I changed a few files” | The actual file list |
+| “Looks safe” | The remaining risks, written down |
 
-DoneProof does not prove that code is correct and does not replace CI, security review, QA, or human judgment. It makes the handoff harder to fake and easier to inspect.
+It does not magically prove that the code is right. It makes vague AI promises easier to check.
 
 Try the [60-second quick start](https://github.com/giugiu-a11y/doneproof#quick-start), watch the [demo](https://github.com/giugiu-a11y/doneproof/blob/main/docs/DEMO.md), choose an [agent integration](https://github.com/giugiu-a11y/doneproof/blob/main/docs/INTEGRATIONS.md), or inspect the [latest release](https://github.com/giugiu-a11y/doneproof/releases/latest).
 
-## Upstream work
+## I also fix tools I use
 
-I also contribute fixes where agent infrastructure fails in ordinary use. Current example: [NousResearch/hermes-agent #15408](https://github.com/NousResearch/hermes-agent/pull/15408), which makes gateway replacement exit cleanly during startup races.
+One example is [this fix for Hermes Agent](https://github.com/NousResearch/hermes-agent/pull/15408), which handles a startup problem more cleanly.
 
-## Focused experiments
+## Start here
 
-- [Multi-Agent Memory Isolation](https://github.com/giugiu-a11y/multi-agent-memory-isolation)
-- [AI Agent Resume Guard](https://github.com/giugiu-a11y/ai-agent-resume-guard)
+Try DoneProof on one change made by an AI:
 
-These remain maintenance-only while DoneProof is the flagship.
+1. follow the [60-second quick start](https://github.com/giugiu-a11y/doneproof#quick-start);
+2. inspect the passing and failing [receipt examples](https://github.com/giugiu-a11y/doneproof/tree/main/examples/receipts);
+3. add the [GitHub Action](https://github.com/giugiu-a11y/doneproof/blob/main/docs/GITHUB_ACTION.md) when you want the same rule in pull requests.
 
-## The useful signal
+The current public release is [v0.5.0](https://github.com/giugiu-a11y/doneproof/releases/tag/v0.5.0).
 
-Stars are welcome, but they are not the goal. Try DoneProof on one agent-generated pull request, then open a focused issue with the install path, a redacted receipt, and the exact point where it helped or got in the way.
+## The feedback that matters
+
+Stars are nice, but a real test is more useful. Try it once and [tell me](https://github.com/giugiu-a11y/doneproof/issues/new/choose) what helped, what confused you, or where it got in the way. Please remove private information before sharing a receipt.
